@@ -44,7 +44,7 @@ specify preset resolve speckit.specify    # chain: lean → typo3 → typo3-llm
 specify preset remove typo3-llm
 
 # THEN the path a consumer actually uses
-specify preset add --from https://github.com/netresearch/spec-kit-typo3-llm/archive/refs/heads/main.tar.gz --priority 3
+specify preset add --from https://github.com/lufox-digital/spec-kit-typo3-llm/archive/refs/heads/main.tar.gz --priority 3
 ```
 
 `--dev` copies a directory and never builds an archive, so it cannot catch an archive-level defect. That is how the symlink problem reached the sibling preset's `main`.
