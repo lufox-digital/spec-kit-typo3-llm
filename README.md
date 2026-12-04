@@ -2,16 +2,16 @@
 
 A [Spec Kit](https://github.com/github/spec-kit) preset for TYPO3 extensions that call a language model. It adds the questions an AI feature gets wrong in the same way every time: which provider capability is assumed, what happens on a provider that lacks it, what leaves the instance, where untrusted model output crosses a boundary, what a run costs and what is stored when nobody measured, and what you assert when the output varies by design.
 
-It stacks **on top of** [spec-kit-typo3](https://github.com/netresearch/spec-kit-typo3), which carries the obligations every TYPO3 extension has. Install both.
+It stacks **on top of** [spec-kit-typo3](https://github.com/lufox-digital/spec-kit-typo3), which carries the obligations every TYPO3 extension has. Install both.
 
 ## Install
 
 ```bash
 # base: every TYPO3 extension
-specify preset add --from https://github.com/netresearch/spec-kit-typo3/archive/refs/heads/main.tar.gz --priority 5
+specify preset add --from https://github.com/lufox-digital/spec-kit-typo3/archive/refs/heads/main.tar.gz --priority 5
 
 # on top: extensions that call a model
-specify preset add --from https://github.com/netresearch/spec-kit-typo3-llm/archive/refs/heads/main.tar.gz --priority 3
+specify preset add --from https://github.com/lufox-digital/spec-kit-typo3-llm/archive/refs/heads/main.tar.gz --priority 3
 ```
 
 Presets resolve lowest-number-first, so the priorities are the layering:
@@ -59,4 +59,4 @@ See the individual license files for full terms.
 
 ## Support
 
-- Issues: [github.com/netresearch/spec-kit-typo3-llm/issues](https://github.com/netresearch/spec-kit-typo3-llm/issues)
+- Issues: [github.com/lufox-digital/spec-kit-typo3-llm/issues](https://github.com/lufox-digital/spec-kit-typo3-llm/issues)

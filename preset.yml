@@ -5,8 +5,8 @@ preset:
   name: "TYPO3 AI Extension Workflow"
   version: "0.1.0"
   description: "Adds the questions an AI feature must answer — provider capability, untrusted output, what leaves the instance, cost, non-determinism, model drift"
-  author: "Netresearch DTT GmbH"
-  repository: "https://github.com/netresearch/spec-kit-typo3-llm"
+  author: "Lufox Digital GmbH"
+  repository: "https://github.com/lufox-digital/spec-kit-typo3-llm"
   license: "MIT"
 
 requires:
