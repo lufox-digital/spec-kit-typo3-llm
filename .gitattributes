@@ -6,7 +6,9 @@
 # (shown for the former CLAUDE.md symlink). With one in the tarball,
 # `specify preset add --from …` fails before anything is read. Keeping it out of
 # the archive keeps both properties: an agent that opens GEMINI.md in a clone
-# finds the rules, and the distributed archive is symlink-free. Measured on the sibling preset spec-kit-typo3, 2026-08-17 — this
+# with symlink support finds the rules (without it, the file holds only the
+# text "AGENTS.md"; read AGENTS.md), and the distributed archive is
+# symlink-free. Measured on the sibling preset spec-kit-typo3, 2026-08-17 — this
 # repository was set up with the fix rather than discovering it again.
 /GEMINI.md export-ignore
 
