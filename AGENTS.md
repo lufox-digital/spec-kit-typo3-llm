@@ -25,13 +25,13 @@ The repository root **is** the preset root: `install_from_archive` looks for `pr
 
 ## No symlinks in the archive
 
-`CLAUDE.md` and `GEMINI.md` are symlinks, and `safe_extract_archive` rejects an archive containing one:
+`GEMINI.md` is a symlink, and `safe_extract_archive` rejects an archive containing one (shown for the former `CLAUDE.md` symlink):
 
 ```text
 Validation Error: Unsafe symlink in tar.gz archive: <repo>-main/CLAUDE.md
 ```
 
-`.gitattributes` marks both `export-ignore`. Removing those lines breaks the documented install. Anything else added as a symlink needs the same treatment.
+`.gitattributes` marks it `export-ignore`. Removing that line breaks the documented install. Anything else added as a symlink needs the same treatment.
 
 ## Testing a change
 
